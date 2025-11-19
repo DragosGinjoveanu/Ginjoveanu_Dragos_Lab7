@@ -1,0 +1,2 @@
+[assembly: XmlnsDefinition("http://schemas.microsoft.com/dotnet/maui/global", "GinjoveanuDragosLab7")]
+[assembly: XmlnsDefinition("http://schemas.microsoft.com/dotnet/maui/global", "GinjoveanuDragosLab7.Pages")]
