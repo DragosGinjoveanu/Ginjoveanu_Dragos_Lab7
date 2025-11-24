@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "7qMBjfTIoDk=",
+  "dgSpecHash": "2KSnRl/22PE=",
   "success": true,
   "projectFilePath": "/Users/dragosginjoveanu/RiderProjects/GinjoveanuDragosLab7/GinjoveanuDragosLab7.csproj",
   "expectedPackageFiles": [
@@ -23,6 +23,14 @@
     "/Users/dragosginjoveanu/.nuget/packages/microsoft.maui.graphics/9.0.111/microsoft.maui.graphics.9.0.111.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/microsoft.maui.resizetizer/9.0.111/microsoft.maui.resizetizer.9.0.111.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/microsoft.net.illink.tasks/9.0.10/microsoft.net.illink.tasks.9.0.10.nupkg.sha512",
+    "/Users/dragosginjoveanu/.nuget/packages/sqlite-net-pcl/1.10.196-beta/sqlite-net-pcl.1.10.196-beta.nupkg.sha512",
+    "/Users/dragosginjoveanu/.nuget/packages/sqlitepclraw.bundle_green/2.1.2/sqlitepclraw.bundle_green.2.1.2.nupkg.sha512",
+    "/Users/dragosginjoveanu/.nuget/packages/sqlitepclraw.core/2.1.2/sqlitepclraw.core.2.1.2.nupkg.sha512",
+    "/Users/dragosginjoveanu/.nuget/packages/sqlitepclraw.lib.e_sqlite3.android/2.1.2/sqlitepclraw.lib.e_sqlite3.android.2.1.2.nupkg.sha512",
+    "/Users/dragosginjoveanu/.nuget/packages/sqlitepclraw.provider.e_sqlite3/2.1.2/sqlitepclraw.provider.e_sqlite3.2.1.2.nupkg.sha512",
+    "/Users/dragosginjoveanu/.nuget/packages/system.buffers/4.4.0/system.buffers.4.4.0.nupkg.sha512",
+    "/Users/dragosginjoveanu/.nuget/packages/system.memory/4.5.3/system.memory.4.5.3.nupkg.sha512",
+    "/Users/dragosginjoveanu/.nuget/packages/system.runtime.compilerservices.unsafe/4.5.2/system.runtime.compilerservices.unsafe.4.5.2.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/xamarin.android.glide/4.16.0.12/xamarin.android.glide.4.16.0.12.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/xamarin.android.glide.annotations/4.16.0.12/xamarin.android.glide.annotations.4.16.0.12.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/xamarin.android.glide.disklrucache/4.16.0.12/xamarin.android.glide.disklrucache.4.16.0.12.nupkg.sha512",
