@@ -2,21 +2,48 @@
 
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="GinjoveanuDragosLab7.ListPage">
-    <StackLayout Margin="20">
-        <Editor Placeholder="Enter the description of the shopping list"
-                Text="{Binding Description}"
-                HeightRequest="100" />
-        <Grid>
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*" />
-                <ColumnDefinition Width="*" />
-            </Grid.ColumnDefinitions>
-            <Button Text="Save"
-                    Clicked="OnSaveButtonClicked" />
-            <Button Grid.Column="1"
-                    Text="Delete"
-                    Clicked="OnDeleteButtonClicked"/>
-        </Grid>
-    </StackLayout>
+             xmlns:ginjoveanuDragosLab7="clr-namespace:GinjoveanuDragosLab7"
+             x:Class="GinjoveanuDragosLab7.ListPage"
+             Title="ListPage">
+    <ContentPage.Content >
+        <StackLayout Margin="20">
+            <Editor Placeholder="Enter the description of the shopping list"
+                    Text="{Binding Description}"
+                    HeightRequest="50" >
+                <Editor.Behaviors>
+                    <ginjoveanuDragosLab7:ValidationBehaviour />
+                </Editor.Behaviors>
+            </Editor>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Button Text="Save"
+                        Clicked="OnSaveButtonClicked" />
+                <Button Grid.Column="1"
+                        Text="Delete"
+                        Clicked="OnDeleteButtonClicked"/>
+            </Grid>
+            <ListView x:Name="listView"
+                      Margin="20">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <TextCell Detail="{Binding Description}" />
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+            
+            <Button Text="Add/Choose Item to buy" 
+                    Clicked="OnChooseButtonClicked" 
+                    MaximumWidthRequest="300"
+                    Margin="0,10,0,0"/>
+
+            <Button Text="Delete Item" 
+                    Clicked="OnDeleteItemButtonClicked" 
+                    MaximumWidthRequest="300" 
+                    BackgroundColor="Red"
+                    Margin="0,10,0,0"/>
+        </StackLayout>
+    </ContentPage.Content>
 </ContentPage>

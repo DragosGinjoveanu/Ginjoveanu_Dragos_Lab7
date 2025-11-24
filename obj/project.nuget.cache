@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "2KSnRl/22PE=",
+  "dgSpecHash": "MWIZ7Pco7pA=",
   "success": true,
   "projectFilePath": "/Users/dragosginjoveanu/RiderProjects/GinjoveanuDragosLab7/GinjoveanuDragosLab7.csproj",
   "expectedPackageFiles": [
@@ -23,7 +23,9 @@
     "/Users/dragosginjoveanu/.nuget/packages/microsoft.maui.graphics/9.0.111/microsoft.maui.graphics.9.0.111.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/microsoft.maui.resizetizer/9.0.111/microsoft.maui.resizetizer.9.0.111.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/microsoft.net.illink.tasks/9.0.10/microsoft.net.illink.tasks.9.0.10.nupkg.sha512",
+    "/Users/dragosginjoveanu/.nuget/packages/newtonsoft.json/9.0.1/newtonsoft.json.9.0.1.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/sqlite-net-pcl/1.10.196-beta/sqlite-net-pcl.1.10.196-beta.nupkg.sha512",
+    "/Users/dragosginjoveanu/.nuget/packages/sqlitenetextensions/2.1.0/sqlitenetextensions.2.1.0.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/sqlitepclraw.bundle_green/2.1.2/sqlitepclraw.bundle_green.2.1.2.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/sqlitepclraw.core/2.1.2/sqlitepclraw.core.2.1.2.nupkg.sha512",
     "/Users/dragosginjoveanu/.nuget/packages/sqlitepclraw.lib.e_sqlite3.android/2.1.2/sqlitepclraw.lib.e_sqlite3.android.2.1.2.nupkg.sha512",
