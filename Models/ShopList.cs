@@ -1,3 +1,4 @@
+using SQLiteNetExtensions.Attributes;
 using SQLite;
 namespace GinjoveanuDragosLab7.Models;
 
@@ -8,4 +9,6 @@ public class ShopList
     [MaxLength(250), Unique]
     public string Description { get; set; }
     public DateTime Date { get; set; }
+    [ForeignKey(typeof(Shop))]
+    public int ShopID { get; set; }
 }

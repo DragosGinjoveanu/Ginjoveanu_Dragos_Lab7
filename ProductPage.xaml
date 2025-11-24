@@ -23,15 +23,21 @@
                 <Button Grid.Column="1"
                         Text="Delete Product" MaximumWidthRequest="200"
                         Clicked="OnDeleteButtonClicked"/>
-                <ListView Grid.Row="1" Grid.Column="0" x:Name="listView"
-                          Margin="20" IsRefreshing="True" >
-                    <ListView.ItemTemplate>
+                <ListView Grid.Row="1" 
+                          Grid.Column="0" 
+                          Grid.ColumnSpan="2" 
+                          x:Name="listView"
+                          Margin="20">  <ListView.ItemTemplate>
                         <DataTemplate>
                             <TextCell Text="{Binding Description}" />
                         </DataTemplate>
                     </ListView.ItemTemplate>
                 </ListView>
-                <Button Grid.Row="2" Grid.Column="0" Text="Add to Shop List"
+
+                <Button Grid.Row="2" 
+                        Grid.Column="0" 
+                        Grid.ColumnSpan="2" 
+                        Text="Add to Shop List"
                         MaximumWidthRequest="200"
                         Clicked="OnAddButtonClicked" />
             </Grid>
